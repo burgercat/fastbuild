@@ -109,6 +109,12 @@ CONFIG_PACKAGE_ucode-mod-uclient=y
 CONFIG_PACKAGE_uhttpd=y
 CONFIG_PACKAGE_uhttpd-mod-ubus=y
 # CONFIG_PACKAGE_wpad-basic-mbedtls is not set
-CONFIG_PACKAGE_wpad-openssl=y
+# CONFIG_PACKAGE_wpad-openssl=y
 # CONFIG_SIGN_EACH_PACKAGE is not set
 # CONFIG_TARGET_ROOTFS_INITRAMFS is not set
+# Additional packages
+CONFIG_PACKAGE_stubby=y
+CONFIG_PACKAGE_luci-app-adblock=y
+CONFIG_PACKAGE_luci-app-tailscale-community=y
+CONFIG_PACKAGE_luci-app-dawn=y
+
