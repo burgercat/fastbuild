@@ -51,6 +51,17 @@ jobs:
         exec docker exec -u 0 -i "${e[@]}" "$@"
         DKR
 
+    - name: Install U-Boot build dependencies
+      run: |
+        docker_exec DK bash -e -c '
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y \
+            python3-dev \
+            python3-setuptools \
+            python3-pyelftools \
+            swig
+        '
+
     - name: Prepare OpenWrt source
       run: |
         docker_exec DK bash -e -c '
